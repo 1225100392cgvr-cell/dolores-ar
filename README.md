@@ -97,6 +97,21 @@ Esperando GPS y brújula, cálculo de visibles, giro con suavizado, primera lect
 El emulador no tiene brújula ni GPS real, así que el recorrido usa el **modo demo** (fuentes simuladas) con el fondo degradado en lugar de la cámara.
 
 <!-- APP_INICIO -->
+Capturas tomadas en el emulador de Android con `flutter drive` (prueba de integraci&oacute;n `integration_test/capturas_test.dart`, que recorre la app y toma una foto de cada pantalla).
+
+**La app abierta en el emulador**
+
+<img src="capturas/app/00_emulador.png" width="380">
+
+| | | |
+|:-:|:-:|:-:|
+| <img src="capturas/app/01_inicio_y_pasaporte.png" width="230"><br>Inicio y pasaporte | <img src="capturas/app/02_mirando_al_norte_sello_conseguido.png" width="230"><br>Mirando al norte sello conseguido | <img src="capturas/app/03_mirando_al_noroeste.png" width="230"><br>Mirando al noroeste |
+| <img src="capturas/app/04_mirando_al_sureste.png" width="230"><br>Mirando al sureste | <img src="capturas/app/05_detalle_de_la_parroquia.png" width="230"><br>Detalle de la parroquia | <img src="capturas/app/06_pasaporte_con_sellos.png" width="230"><br>Pasaporte con sellos |
+
+**La prueba de integraci&oacute;n ejecutada desde el cmd**
+
+![Prueba de integraci&oacute;n en el cmd](capturas/app/prueba_integracion_cmd.png)
+
 <!-- APP_FIN -->
 
 ---
