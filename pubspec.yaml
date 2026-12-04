@@ -1,0 +1,25 @@
+name: dolores_ar
+description: App turística con realidad aumentada para visitar Dolores Hidalgo (TDD).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.4.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.11.0
+  geolocator: ^13.0.1
+  flutter_compass: ^0.8.1
+  model_viewer_plus: ^1.9.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  integration_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true

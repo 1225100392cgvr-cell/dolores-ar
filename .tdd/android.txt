@@ -1,0 +1,5 @@
+permiso android.permission.INTERNET
+permiso android.permission.CAMERA
+permiso android.permission.ACCESS_FINE_LOCATION
+permiso android.permission.ACCESS_COARSE_LOCATION
+minsdk 24

@@ -1,0 +1,5 @@
+1|test/geo_test.dart|lib/dominio/geo.dart
+2|test/motor_ar_test.dart|lib/dominio/motor_ar.dart
+3|test/pasaporte_test.dart|lib/dominio/pasaporte.dart
+4|test/ar_viewmodel_test.dart|lib/presentacion/ar_viewmodel.dart
+5|*|
